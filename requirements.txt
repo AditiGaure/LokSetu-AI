@@ -1,0 +1,26 @@
+# =============================================================================
+# LokSetu AI — Boli-to-Bazaar Digital Bridge
+# Project Python Dependencies
+# =============================================================================
+
+# --- Core Web Server & API (Required for app.py) ---
+Flask>=3.1.0
+Werkzeug>=3.1.0
+Jinja2>=3.1.0
+
+# --- Aditi AI Vision, Voice, Translation & QR Engine (Optional / Full ML Mode) ---
+# Note: app.py automatically uses pure-Python fallbacks if these are omitted.
+tensorflow>=2.15.0
+numpy>=1.26.0
+pillow>=10.0.0
+pandas>=2.1.0
+qrcode>=7.4.2
+deep-translator>=1.11.4
+opencv-python>=4.9.0
+SpeechRecognition>=3.10.0
+
+# --- Optional: Required only if running local desktop mic capture via PyAudio ---
+# pyaudio>=0.2.14
+
+# --- Optional: Production WSGI server for cloud deployment (Render / Railway) ---
+# gunicorn>=22.0.0

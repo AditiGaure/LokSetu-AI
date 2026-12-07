@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LokSetu AI — Vidarbha Boli-to-Bazaar Heritage Marketplace</title>
+  <link rel="icon" type="image/webp" href="/static/loksetu_logo.webp" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="karvati-top-strip"></div>
+
+  <!-- Sticky Topbar with All-India 6-Language Selector -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <img class="brand-logo" src="/static/loksetu_logo.webp" alt="LokSetu AI Logo" />
+        <div>
+          <div class="brand-title" data-i18n="brandName">LokSetu AI</div>
+          <div class="brand-sub" data-i18n="brandTag">Boli-to-Bazaar Digital Bridge • Vidarbha GI Cluster</div>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" aria-label="Primary Navigation">
+        <button class="nav-tab active" data-tab="marketplace" data-i18n="navMarketplace">Buyer Marketplace</button>
+        <button class="nav-tab" data-tab="ai-studio" data-i18n="navAiStudio">AI Upload &amp; Detect</button>
+        <button class="nav-tab" data-tab="artisan-portal" data-i18n="navArtisanPortal">Artisan Portal (OTP)</button>
+      </nav>
+
+      <!-- All-India 6-Language UI Toggle -->
+      <div class="lang-switcher" role="group" aria-label="Language Selector">
+        <button class="lang-btn" data-lang="hi">हिंदी</button>
+        <button class="lang-btn" data-lang="mr">मराठी</button>
+        <button class="lang-btn active" data-lang="en">English</button>
+        <button class="lang-btn" data-lang="gu">ગુજરાતી</button>
+        <button class="lang-btn" data-lang="bn">বাংলা</button>
+        <button class="lang-btn" data-lang="ta">தமிழ்</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Asymmetric Editorial Hero + 5-Craft Heritage Mosaic -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-kicker" data-i18n="heroKicker">Vidarbha GI Craft Corridor • Nagpur • Bhandara • Wardha</div>
+        <h1 data-i18n="heroTitle">Buy Authentic Vidarbha Crafts Directly from Artisans</h1>
+        <p class="hero-sub" data-i18n="heroSubtitle">98.7% Vision AI verification, Fair-Price Engine, and SHA-256 Anti-Fake QR Passports — zero middleman exploitation.</p>
+
+        <div class="hero-actions">
+          <button class="btn btn-gold" type="button" onclick="jumpToCraftFilter('ALL')" data-i18n="ctaExploreMarket">Explore Craft Gallery</button>
+          <button class="btn btn-glass" type="button" onclick="switchTab('ai-studio')" data-i18n="ctaSellAi">List via AI Studio →</button>
+        </div>
+
+        <div class="hero-pills">
+          <span class="hero-pill" data-i18n="statCrafts">5 Vidarbha Crafts</span>
+          <span class="hero-pill" data-i18n="statAccuracy">98.7% AI Accuracy</span>
+          <span class="hero-pill" data-i18n="statQr">SHA-256 QR Passports</span>
+          <span class="hero-pill" data-i18n="statNoCod">Prepaid UPI Only (No COD)</span>
+        </div>
+      </div>
+
+      <!-- Interactive 5-Craft Local Photo Mosaic -->
+      <div class="craft-mosaic" aria-label="Vidarbha Heritage Craft Gallery">
+        <button class="mosaic-tile span-3" type="button" onclick="jumpToCraftFilter('Bhandara Karvati Kathi Sarees')">
+          <img src="/static/products/bhandara_karvati_saree.jpg" alt="Bhandara Karvati Kathi Saree" />
+          <span class="mosaic-caption" data-i18n="mosaicTagSaree">Karvati Kathi Saree</span>
+        </button>
+        <button class="mosaic-tile span-3" type="button" onclick="jumpToCraftFilter('Nagpur Handloom')">
+          <img src="/static/products/nagpur_handloom.jpg" alt="Nagpur Handloom" />
+          <span class="mosaic-caption" data-i18n="mosaicTagHandloom">Nagpur Handloom</span>
+        </button>
+        <button class="mosaic-tile span-2" type="button" onclick="jumpToCraftFilter('Wardha Bamboo Crafts')">
+          <img src="/static/products/wardha_bamboo.jpg" alt="Wardha Bamboo Crafts" />
+          <span class="mosaic-caption" data-i18n="mosaicTagBamboo">Wardha Bamboo</span>
+        </button>
+        <button class="mosaic-tile span-2" type="button" onclick="jumpToCraftFilter('Maharashtra Warli Paintings')">
+          <img src="/static/products/warli_painting.jpg" alt="Maharashtra Warli Painting" />
+          <span class="mosaic-caption" data-i18n="mosaicTagWarli">Warli Folk Art</span>
+        </button>
+        <button class="mosaic-tile span-2" type="button" onclick="jumpToCraftFilter('Nagpur Orange Products')">
+          <img src="/static/products/nagpur_oranges.jpg" alt="Nagpur Mandarin Oranges" />
+          <span class="mosaic-caption" data-i18n="mosaicTagOrange">Nagpur Mandarin</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <div class="karvati-divider"></div>
+
+  <!-- 4-Step Boli-to-Bazaar Journey Strip -->
+  <section class="journey-strip">
+    <div class="journey-step">
+      <strong data-i18n="step1Title">1. Live Capture</strong>
+      <span data-i18n="step1Desc">98.7% Vision AI craft recognition</span>
+    </div>
+    <div class="journey-step">
+      <strong data-i18n="step2Title">2. 6-Language Boli Mic</strong>
+      <span data-i18n="step2Desc">Voice-to-English &amp; Smart AI Sahayak</span>
+    </div>
+    <div class="journey-step">
+      <strong data-i18n="step3Title">3. Fair-Price Engine</strong>
+      <span data-i18n="step3Desc">Middleman vs. direct profit % split</span>
+    </div>
+    <div class="journey-step">
+      <strong data-i18n="step4Title">4. SHA-256 QR + UPI</strong>
+      <span data-i18n="step4Desc">Anti-fake passport &amp; no-COD protection</span>
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- ==================== VIEW 1: BUYER MARKETPLACE ==================== -->
+    <section id="view-marketplace" class="view-section active">
+      <div class="section-header">
+        <div>
+          <h2 data-i18n="marketHeading">Verified Buyer Marketplace (Live Products Only)</h2>
+          <p data-i18n="marketSub">Draft rate-check items are strictly hidden — only PUBLISHED_LIVE crafts with matching SHA-256 QR Passports appear here.</p>
+        </div>
+        <div class="chip-row">
+          <span class="badge badge-green">
+            <span id="liveCountNum">0</span> <span data-i18n="liveCountLabel">Live Products</span>
+          </span>
+          <span class="badge badge-amber">
+            <span id="draftHiddenNum">0</span> <span data-i18n="draftsHiddenLabel">Drafts Hidden</span>
+          </span>
+        </div>
+      </div>
+
+      <div class="market-toolbar">
+        <div class="chip-row" id="craftFilterRow">
+          <button class="chip active" data-craft="ALL" data-i18n="filterAll">All Crafts</button>
+          <button class="chip" data-craft="Bhandara Karvati Kathi Sarees">Karvati Kathi Sarees</button>
+          <button class="chip" data-craft="Nagpur Handloom">Nagpur Handloom</button>
+          <button class="chip" data-craft="Wardha Bamboo Crafts">Wardha Bamboo</button>
+          <button class="chip" data-craft="Maharashtra Warli Paintings">Warli Paintings</button>
+          <button class="chip" data-craft="Nagpur Orange Products">Nagpur Orange</button>
+        </div>
+        <input id="marketSearch" class="search-input" type="search" data-i18n-placeholder="searchPlaceholder" placeholder="Search craft, artisan, or district..." />
+      </div>
+
+      <div id="marketplaceGrid" class="product-grid"></div>
+    </section>
+
+    <!-- ==================== VIEW 2: AI UPLOAD & LIVE DETECTION ==================== -->
+    <section id="view-ai-studio" class="view-section">
+      <div class="section-header">
+        <div>
+          <h2 data-i18n="aiHeading">AI Upload &amp; Live Craft Detection Studio</h2>
+          <p data-i18n="aiSub">Live webcam capture or photo upload + 6-language voice mic to detect craft, fair price, and generate QR passport.</p>
+        </div>
+        <div id="studioSessionBadge" class="badge badge-indigo"></div>
+      </div>
+
+      <div class="two-col">
+        <!-- Left: Camera + Voice Input -->
+        <div class="card">
+          <h3 style="margin-top:0;color:var(--indigo);" data-i18n="cameraSectionTitle">1. Live Webcam or Photo Upload</h3>
+
+          <div class="webcam-box" id="webcamBox">
+            <video id="webcamVideo" autoplay playsinline style="display:none;"></video>
+            <img id="previewImage" src="/static/products/wardha_bamboo.jpg" alt="Product Preview" style="cursor:zoom-in;" onclick="openCustomImageLightbox(this.src, document.getElementById('resCraftName')?.textContent || 'Product Preview')" />
+          </div>
+
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
+            <button id="btnOpenWebcam" class="btn btn-indigo" type="button" data-i18n="openWebcamBtn">Open Live Webcam</button>
+            <button id="btnCapturePhoto" class="btn btn-primary" type="button" style="display:none;" data-i18n="capturePhotoBtn">Capture Photo</button>
+            <button id="btnCloseWebcam" class="btn btn-outline" type="button" style="display:none;" data-i18n="closeWebcamBtn">Close Camera</button>
+            <label class="btn btn-outline" style="cursor:pointer;">
+              <span data-i18n="uploadPhotoBtn">Upload Photo File</span>
+              <input id="fileUploadInput" type="file" accept="image/*" hidden />
+            </label>
+            <button id="btnUseSample" class="btn btn-outline" type="button" data-i18n="useSampleBtn">Use Today's Live Capture</button>
+          </div>
+
+          <div class="field" style="margin-bottom:16px;">
+            <label for="craftPresetSelect" data-i18n="craftHintLabel">Demo Craft Preset (Optional):</label>
+            <select id="craftPresetSelect">
+              <option value="">Auto-Detect via keras_model.h5</option>
+              <option value="Wardha Bamboo Crafts">Wardha Bamboo Crafts (live_captured_product.jpg)</option>
+              <option value="Bhandara Karvati Kathi Sarees">Bhandara Karvati Kathi Sarees</option>
+              <option value="Nagpur Handloom">Nagpur Handloom</option>
+              <option value="Maharashtra Warli Paintings">Maharashtra Warli Paintings</option>
+              <option value="Nagpur Orange Products">Nagpur Orange Products</option>
+            </select>
+          </div>
+
+          <hr style="border:none;border-top:1px solid var(--border);margin:16px 0;" />
+
+          <h3 style="margin-top:0;color:var(--indigo);" data-i18n="voiceSectionTitle">2. 6-Language Voice Mic &amp; Smart AI Sahayak</h3>
+
+          <button id="btnMic" class="mic-btn" type="button">
+            <span id="micIcon">🎙️</span>
+            <span id="micBtnLabel" data-i18n="micBtnStart">Speak on Mic</span>
+            <span id="micLangTag" class="badge badge-indigo">hi-IN</span>
+          </button>
+
+          <div id="micStatusRow" class="mic-status-row">
+            <span id="micStatusText" data-i18n="micIdleHint">Tap "Speak on Mic" &amp; speak — AI Sahayak responds automatically.</span>
+            <label class="autospeak-toggle" title="Speak AI Sahayak answer aloud">
+              <input id="autoSpeakToggle" type="checkbox" checked />
+              <span data-i18n="autoSpeakLabel">🔊 Auto-Speak</span>
+            </label>
+          </div>
+          <div id="micLevelWrap" class="mic-level-wrap" style="display:none;">
+            <div id="micLevelBar" class="mic-level-bar"></div>
+          </div>
+
+          <div class="field" style="margin-bottom:10px;">
+            <textarea id="boliInput" rows="3" data-i18n-placeholder="boliPlaceholder" placeholder="Speak about your product or ask AI Sahayak a question..."></textarea>
+          </div>
+
+          <div class="chip-row" style="margin-bottom:10px;">
+            <button type="button" class="chip" id="btnSampleQ1" data-i18n="sampleQ1">Is this an authentic GI craft and what is its fair price?</button>
+            <button type="button" class="chip" id="btnSampleQ2" data-i18n="sampleQ2">Handcrafted eco-friendly bamboo basket from Wardha</button>
+          </div>
+
+          <!-- Inline Smart AI Sahayak Live Response (visible right where user speaks) -->
+          <div id="inlineSahayakCard" class="inline-sahayak-card">
+            <div class="inline-sahayak-head">
+              <span style="font-size:0.8rem;font-weight:800;color:var(--indigo);display:inline-flex;align-items:center;gap:6px;">
+                <span>✨</span>
+                <span data-i18n="sahayakAnswerLabel">Smart AI Sahayak Answer</span>
+              </span>
+              <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+                <span id="inlineSahayakCraftPill" class="badge badge-amber" style="display:none;"></span>
+                <select id="ttsSpeedSelect" class="tts-speed-select" aria-label="Voice speed">
+                  <option value="1.25" selected>1.25x</option>
+                  <option value="1.0">1.0x</option>
+                  <option value="0.90">0.9x</option>
+                </select>
+                <button id="btnSpeakReply" class="btn btn-outline" type="button" style="padding:3px 10px;font-size:0.74rem;" data-i18n="listenReplyBtn">🔊 Listen</button>
+              </div>
+            </div>
+            <div id="inlineSpokenRow" class="inline-spoken-row" style="display:none;">
+              <strong data-i18n="youSpokeLabel">You said:</strong> <span id="inlineSpokenText"></span>
+            </div>
+            <p id="inlineSahayakAnswer" class="inline-sahayak-answer"></p>
+
+            <!-- Clear Product Explanation for Uploaded Item -->
+            <div id="inlineProductExplain" class="inline-product-explain">
+              <div class="explain-title" data-i18n="aboutProductTitle">📦 About Your Uploaded Product</div>
+              <ul class="explain-list">
+                <li><strong data-i18n="whatItIsLabel">What it is:</strong> <span id="inlineWhatItIs"></span></li>
+                <li><strong data-i18n="howMadeLabel">How it is made:</strong> <span id="inlineHowMade"></span></li>
+                <li><strong data-i18n="whySpecialLabel">Why it is special:</strong> <span id="inlineWhySpecial"></span></li>
+              </ul>
+            </div>
+
+            <div id="inlineEnglishWrap" class="inline-english-wrap">
+              <strong data-i18n="englishListingLabel">AI English Marketplace Description</strong>:
+              <span id="inlineEnglishDesc"></span>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button id="btnAskSahayak" class="btn btn-indigo" style="flex:1;" type="button" data-i18n="askSahayakBtn">
+              Ask AI Sahayak
+            </button>
+            <button id="btnRunAi" class="btn btn-primary" style="flex:1.4;" type="button" data-i18n="runAiBtn">
+              Run Vision AI &amp; Fair Price Check
+            </button>
+          </div>
+        </div>
+
+        <!-- Right: AI Results + 2 Choice Action Buttons -->
+        <div class="card" id="aiResultCard">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+            <h3 style="margin:0;color:var(--indigo);" data-i18n="resultTitle">3. AI Detection &amp; Fair-Price Report</h3>
+            <span id="aiConfidenceBadge" class="badge badge-green">98.7% AI Verified</span>
+          </div>
+
+          <div style="margin-top:14px;padding:12px;border-radius:12px;background:var(--surface-alt);">
+            <div style="font-size:0.78rem;color:var(--muted);font-weight:700;" data-i18n="detectedCraftLabel">Detected Craft</div>
+            <div id="resCraftName" style="font-size:1.25rem;font-weight:800;color:var(--indigo);">Wardha Bamboo Crafts</div>
+            <div id="resModelSource" style="font-size:0.78rem;color:var(--muted);margin-top:2px;">keras_model.h5 • Wardha</div>
+          </div>
+
+          <!-- Smart AI Sahayak Answer -->
+          <div style="margin-top:14px;padding:12px;border-radius:12px;background:#eef6ff;border:1px solid #bfdbfe;">
+            <div style="font-size:0.78rem;font-weight:800;color:var(--indigo);" data-i18n="sahayakAnswerLabel">Smart AI Sahayak Answer</div>
+            <p id="resSahayakAnswer" style="margin:4px 0 8px;font-size:0.9rem;"></p>
+            <div style="font-size:0.75rem;font-weight:700;color:var(--muted);" data-i18n="englishListingLabel">AI English Marketplace Description</div>
+            <p id="resEnglishDesc" style="margin:3px 0 0;font-size:0.86rem;color:var(--ink);"></p>
+          </div>
+
+          <!-- Fair Price & Profit % -->
+          <div style="margin-top:14px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+              <strong style="color:var(--indigo);" data-i18n="fairPriceReportTitle">Fair Price &amp; Profit Breakdown</strong>
+              <span id="resProfitBadge" class="badge badge-green">+154.5% Extra Profit</span>
+            </div>
+            <div class="price-box">
+              <div class="price-grid-3">
+                <div class="price-col">
+                  <small data-i18n="middlemanPriceLabel">Old Middleman</small>
+                  <strong id="resTraderPrice">₹110</strong>
+                </div>
+                <div class="price-col highlight">
+                  <small data-i18n="fairPriceLabel">LokSetu Fair Price</small>
+                  <strong id="resDirectPrice">₹280</strong>
+                </div>
+                <div class="price-col">
+                  <small data-i18n="onlineBenchmarkLabel">Online Benchmark</small>
+                  <strong id="resOnlinePrice">₹368</strong>
+                </div>
+              </div>
+            </div>
+            <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:8px;font-size:0.82rem;color:var(--muted);">
+              <span><span data-i18n="netPayoutLabel">Net Artisan Take-Home</span>: <strong id="resNetPayout" style="color:var(--forest);">₹260.4</strong></span>
+              <span><span data-i18n="buyerSavesLabel">Buyer Saves</span>: <strong id="resBuyerSaves" style="color:var(--terracotta);">23.9%</strong></span>
+            </div>
+          </div>
+
+          <!-- GI Heritage Story -->
+          <div style="margin-top:14px;padding:12px;border-radius:12px;border:1px solid var(--border);background:#fcfaf6;">
+            <div style="font-size:0.78rem;font-weight:800;color:var(--zari);" data-i18n="heritageStoryTitle">GI Heritage Story &amp; SEO Tags</div>
+            <div id="resGiRef" style="font-size:0.8rem;font-weight:700;color:var(--indigo);margin-top:4px;"></div>
+            <p id="resStory" style="margin:4px 0 8px;font-size:0.86rem;color:var(--muted);"></p>
+            <div id="resSeoTags" class="tag-row"></div>
+          </div>
+
+          <!-- 2 Choice Buttons -->
+          <div class="action-choice-grid">
+            <button id="btnPublishLive" class="btn btn-green" type="button" data-i18n="publishQrBtn">
+              Publish &amp; Generate QR
+            </button>
+            <button id="btnSaveDraft" class="btn btn-outline" type="button" data-i18n="saveDraftBtn">
+              Save as Draft — Rate Check Only
+            </button>
+          </div>
+
+          <!-- Instant Result Confirmation Banner -->
+          <div id="publishOutcomeBox" style="display:none;margin-top:14px;padding:14px;border-radius:12px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 3: ARTISAN PORTAL (OTP + GAON SAHAYAK) ==================== -->
+    <section id="view-artisan-portal" class="view-section">
+      <div class="section-header">
+        <div>
+          <h2 data-i18n="portalHeading">Artisan Portal — OTP Login &amp; Gaon Sahayak Mode</h2>
+          <p data-i18n="portalSub">Sign in directly with OTP or switch to Gaon Sahayak (Village Helper) mode for artisans without smartphones.</p>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <div id="portalLoginFormWrap">
+            <div class="mode-grid">
+              <button type="button" class="mode-card active" id="modeSelfBtn" data-mode="self">
+                <h4 data-i18n="modeSelfTitle">Self-Artisan (OTP Login)</h4>
+                <p data-i18n="modeSelfDesc">Verify your mobile number via OTP and link your direct UPI ID.</p>
+              </button>
+              <button type="button" class="mode-card" id="modeSahayakBtn" data-mode="sahayak">
+                <h4 data-i18n="modeSahayakTitle">Gaon Sahayak (Village Helper)</h4>
+                <p data-i18n="modeSahayakDesc">Village helper or CSC operator lists crafts on behalf of artisans without smartphones.</p>
+              </button>
+            </div>
+
+            <div class="form-grid">
+              <div id="sahayakFields" style="display:none;gap:12px;">
+                <div class="field">
+                  <label for="sahayakNameInput" data-i18n="labelSahayakName">Gaon Sahayak Name</label>
+                  <input id="sahayakNameInput" type="text" placeholder="e.g., Prashant Bhau (CSC Sahayak)" value="Prashant Bhau (CSC Sahayak)" />
+                </div>
+                <div class="field">
+                  <label for="villageInput" data-i18n="labelVillage">Village / Craft Cluster</label>
+                  <input id="villageInput" type="text" placeholder="e.g., Seloo, Wardha" value="Seloo, Wardha" />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="artisanPhoneInput" data-i18n="labelPhone">Mobile Number (10 digits)</label>
+                <input id="artisanPhoneInput" type="tel" maxlength="10" placeholder="9876543210" value="9823011223" />
+              </div>
+
+              <div class="field">
+                <label for="artisanNameInput" data-i18n="labelArtisanName">Artisan Full Name</label>
+                <input id="artisanNameInput" type="text" placeholder="e.g., Sunita Tai" value="Sunita Tai" />
+              </div>
+
+              <div class="field">
+                <label for="artisanUpiInput" data-i18n="labelUpi">Verified UPI ID (Direct Artisan Payout)</label>
+                <input id="artisanUpiInput" type="text" placeholder="sunitatai@okicici" value="sunitatai@okicici" />
+              </div>
+
+              <button id="btnSendOtp" class="btn btn-indigo" type="button" data-i18n="sendOtpBtn">Send OTP</button>
+
+              <div id="otpVerifyBox" style="display:none;padding:12px;border-radius:12px;background:var(--surface-alt);">
+                <div id="demoOtpBanner" class="badge badge-amber" style="margin-bottom:10px;"></div>
+                <div class="field" style="margin-bottom:10px;">
+                  <label for="otpInput" data-i18n="labelOtp">Enter 6-digit OTP</label>
+                  <input id="otpInput" type="text" maxlength="6" placeholder="6-digit OTP" />
+                </div>
+                <button id="btnVerifyOtp" class="btn btn-green" style="width:100%;" type="button" data-i18n="verifyOtpBtn">
+                  Verify OTP &amp; Continue
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div id="portalLoggedInWrap" style="display:none;">
+            <div class="badge badge-green" style="margin-bottom:10px;" data-i18n="sessionActiveTitle">Verified Artisan Session Active</div>
+            <div id="sessionSummaryCard" style="padding:14px;border-radius:12px;background:var(--surface-alt);margin-bottom:14px;"></div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              <button id="btnGoToAiStudio" class="btn btn-primary" type="button" data-i18n="openAiStudioBtn">Open AI Upload &amp; Detection →</button>
+              <button id="btnLogoutPortal" class="btn btn-outline" type="button" data-i18n="logoutBtn">Logout / Switch</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="margin-top:0;color:var(--indigo);" data-i18n="myListingsHeading">Artisan Dashboard Listings (Live + Drafts)</h3>
+          <div id="artisanListingsContainer" style="display:grid;gap:12px;"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== MODAL: QR PASSPORT VERIFICATION ==================== -->
+  <div id="qrModalBackdrop" class="modal-backdrop">
+    <div class="modal">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <h3 style="margin:0;color:var(--indigo);" data-i18n="qrModalTitle">Anti-Fake SHA-256 Heritage Passport</h3>
+        <button class="btn btn-outline" onclick="closeModal('qrModalBackdrop')" data-i18n="closeBtn">Close</button>
+      </div>
+      <div id="qrModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: ANTI-FRAUD CHECKOUT ==================== -->
+  <div id="checkoutModalBackdrop" class="modal-backdrop">
+    <div class="modal">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <h3 style="margin:0;color:var(--indigo);" data-i18n="checkoutTitle">Anti-Fake Direct Checkout</h3>
+        <button class="btn btn-outline" onclick="closeModal('checkoutModalBackdrop')" data-i18n="closeBtn">Close</button>
+      </div>
+      <div id="checkoutModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: PRODUCT IMAGE LIGHTBOX ==================== -->
+  <div id="imageLightboxBackdrop" class="modal-backdrop" onclick="if(event.target===this) closeModal('imageLightboxBackdrop')">
+    <div class="modal lightbox-modal">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;">
+        <div>
+          <h3 id="lightboxTitle" style="margin:0;color:var(--indigo);font-size:1.05rem;"></h3>
+          <div id="lightboxMeta" style="font-size:0.78rem;color:var(--muted);"></div>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;">
+          <button id="lightboxZoomBtn" class="btn btn-outline" type="button" style="padding:7px 12px;font-size:0.8rem;" onclick="toggleLightboxZoom()">🔍 Zoom</button>
+          <button class="btn btn-outline" type="button" onclick="closeModal('imageLightboxBackdrop')" data-i18n="closeBtn">Close</button>
+        </div>
+      </div>
+
+      <div class="lightbox-stage" id="lightboxStage">
+        <img id="lightboxImg" src="" alt="Product Full View" onclick="toggleLightboxZoom()" />
+        <button id="lightboxPrev" class="carousel-btn prev" type="button" aria-label="Previous photo" onclick="stepLightbox(-1)">‹</button>
+        <button id="lightboxNext" class="carousel-btn next" type="button" aria-label="Next photo" onclick="stepLightbox(1)">›</button>
+        <span id="lightboxCounter" class="lightbox-counter">1 / 1</span>
+      </div>
+
+      <div id="lightboxThumbs" class="lightbox-thumbs"></div>
+
+      <div id="lightboxFooter" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:14px;"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="/static/translations.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

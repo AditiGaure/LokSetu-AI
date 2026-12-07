@@ -1,0 +1,6 @@
+craft_category,average_raw_material_cost,average_labour_cost,average_packaging_cost,average_shipping_cost,estimated_total_cost,online_reference_price,recommended_price_range,sample_count,data_status,source_reference,confidence_tier
+"Nagpur Handloom",786,1659,125,128,2698,4598,"₹1640 – ₹9520",8,"SYNTHETIC_DEMO","SRC-GOV-MSHC / SRC-MKT-ITOKRI","HIGH"
+"Bhandara Karvati Kathi Sarees",2275,3544,218,160,6197,10861,"₹2580 – ₹15890",8,"SYNTHETIC_DEMO","SRC-GI-390 / SRC-MKT-ITOKRI","HIGH"
+"Wardha Bamboo Crafts",65,124,35,75,299,778,"₹210 – ₹930",8,"SYNTHETIC_DEMO","SRC-MSME-SFURTI / SRC-MKT-INDIAMART","HIGH"
+"Maharashtra Warli Paintings",164,336,71,94,665,2592,"₹320 – ₹2520",8,"SYNTHETIC_DEMO","SRC-GI-239 / SRC-MKT-ETSY","HIGH"
+"Nagpur Orange Products",46,37,24,68,175,231,"₹140 – ₹360",8,"SYNTHETIC_DEMO","SRC-GI-385 / SRC-MKT-AMAZON","HIGH"

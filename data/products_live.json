@@ -1,0 +1,237 @@
+[
+  {
+    "product_id": "NGP-ORG-020901",
+    "artisan_name": "Rameshwar Uncle",
+    "craft_type": "Nagpur Orange Products",
+    "ai_confidence_pct": 96.2,
+    "original_boli": "Nagpur ke taaze santre",
+    "english_title": "Authentic Nagpur Orange Products by Rameshwar Uncle",
+    "english_description": "Nagpur ke taaze santre",
+    "cultural_heritage_story": "Artisanal produce crafted from sun-ripened GI-tagged Nagpur oranges grown in Vidarbha orchards.",
+    "gi_reference": "GI Tagged Nagpur Mandarin Orange (Application #385, Kalmeshwar & Katol)",
+    "seo_tags": [
+      "Nagpur Orange",
+      "GI Tag Orange",
+      "Vidarbha Farm",
+      "VocalForLocal"
+    ],
+    "pricing": {
+      "trader_payout": 85,
+      "recommended_direct_price": 210,
+      "online_retail_benchmark": 245,
+      "profit_uplift_pct": 147.1
+    },
+    "delivery_and_payment": "Doorstep Pickup | Prepaid UPI Only (No Online COD)",
+    "status": "PUBLISHED_LIVE",
+    "qr_code_image": "qr_codes\\NGP-ORG-020901_QR.png",
+    "security_signature": "SHA256-A69A316520CD",
+    "product_image_url": "/static/products/nagpur_oranges.jpg",
+    "village": "Kalmeshwar, Nagpur"
+  },
+  {
+    "product_id": "BHD-KKS-104512",
+    "artisan_name": "Kavita Meshram",
+    "language": "Marathi (मराठी)",
+    "craft_type": "Bhandara Karvati Kathi Sarees",
+    "ai_confidence_pct": 98.7,
+    "original_boli": "मोहाडी आणि पवनी हातमागावर विणलेली अस्सल टसर करवती काठी साडी",
+    "english_title": "Handwoven Bhandara Karvati Kathi Tussar Silk Saree by Kavita Meshram",
+    "english_description": "Authentic natural cream Tussar silk saree from Mohadi & Pauni cluster featuring signature deep-maroon saw-tooth (Karvati) temple borders and fine gold zari pallu.",
+    "cultural_heritage_story": "Authentic Bhandara Tussar silk saree featuring iconic saw-tooth (Karvati) temple borders woven with natural dyes.",
+    "gi_reference": "GI Registered Craft (Application #390, Mohadi & Pauni Cluster)",
+    "seo_tags": [
+      "Karvati Kathi",
+      "Bhandara Tussar",
+      "GI Tag Saree",
+      "Vidarbha Heritage"
+    ],
+    "pricing": {
+      "trader_payout": 4500,
+      "recommended_direct_price": 10080,
+      "online_retail_benchmark": 11733,
+      "profit_uplift_pct": 124.0
+    },
+    "delivery_and_payment": "Doorstep Pickup | Prepaid UPI Only (No Online COD)",
+    "status": "PUBLISHED_LIVE",
+    "product_image_url": "/static/products/bhandara_karvati_saree.jpg",
+    "village": "Mohadi, Bhandara",
+    "assisted_by_gaon_sahayak": false,
+    "sahayak_name": "",
+    "qr_code_image": "qr_codes\\BHD-KKS-104512_QR.png",
+    "security_signature": "SHA256-234DA04506B9",
+    "product_images": [
+      "/static/products/bhandara_karvati_saree.jpg",
+      "/static/products/bhandara_karvati_saree_2.jpg"
+    ]
+  },
+  {
+    "product_id": "NGP-HDM-112030",
+    "artisan_name": "Vasantrao Koshti",
+    "language": "Hindi (हिंदी)",
+    "craft_type": "Nagpur Handloom",
+    "ai_confidence_pct": 97.5,
+    "original_boli": "उमरेड के पारंपरिक पिट-लूम पर बुना शुद्ध सूती अंगवस्त्र और दुपट्टा",
+    "english_title": "Pure Cotton Nagpur Handloom Pit-Loom Stole Set by Vasantrao Koshti",
+    "english_description": "Breathable indigo and terracotta striped handwoven pure cotton stoles crafted on traditional wooden pit-looms in Umred, Nagpur.",
+    "cultural_heritage_story": "Handwoven by master weavers of Nagpur using breathable pure cotton and traditional pit-looms passed down for generations.",
+    "gi_reference": "Vidarbha Handloom Cluster (Umred & Kamptee)",
+    "seo_tags": [
+      "Nagpur Handloom",
+      "Pure Cotton",
+      "VocalForLocal",
+      "Handmade India"
+    ],
+    "pricing": {
+      "trader_payout": 1500,
+      "recommended_direct_price": 3190,
+      "online_retail_benchmark": 4195,
+      "profit_uplift_pct": 112.7
+    },
+    "delivery_and_payment": "Doorstep Pickup | Prepaid UPI Only (No Online COD)",
+    "status": "PUBLISHED_LIVE",
+    "product_image_url": "/static/products/nagpur_handloom.jpg",
+    "village": "Umred, Nagpur",
+    "assisted_by_gaon_sahayak": true,
+    "sahayak_name": "Prashant Bhau (CSC Sahayak)",
+    "qr_code_image": "qr_codes\\NGP-HDM-112030_QR.png",
+    "security_signature": "SHA256-816C30971617",
+    "product_images": [
+      "/static/products/nagpur_handloom.jpg",
+      "/static/products/nagpur_handloom_2.jpg"
+    ]
+  },
+  {
+    "product_id": "MSH-WRL-115540",
+    "artisan_name": "Rekha Madavi",
+    "language": "Marathi (मराठी)",
+    "craft_type": "Maharashtra Warli Paintings",
+    "ai_confidence_pct": 98.1,
+    "original_boli": "नैसर्गिक मातीच्या रंगावर पांढऱ्या तांदळाच्या पेस्टने काढलेली पारंपरिक वारली कलाकृती",
+    "english_title": "Framed Maharashtra Warli Tribal Folk Painting by Rekha Madavi",
+    "english_description": "Traditional teak-framed Warli folk painting hand-painted using white rice paste and natural terracotta earth pigments depicting harvest and community dance.",
+    "cultural_heritage_story": "Traditional Warli tribal painting created using white rice paste and natural earth pigments depicting harmony with nature.",
+    "gi_reference": "GI Registered Tribal Folk Art (Application #239)",
+    "seo_tags": [
+      "Warli Art",
+      "GI Tag Art",
+      "Tribal Painting",
+      "Indian Folk Art"
+    ],
+    "pricing": {
+      "trader_payout": 240,
+      "recommended_direct_price": 680,
+      "online_retail_benchmark": 1080,
+      "profit_uplift_pct": 183.3
+    },
+    "delivery_and_payment": "Doorstep Pickup | Prepaid UPI Only (No Online COD)",
+    "status": "PUBLISHED_LIVE",
+    "product_image_url": "/static/products/warli_painting.jpg",
+    "village": "Wardha Tribal Cluster",
+    "assisted_by_gaon_sahayak": false,
+    "sahayak_name": "",
+    "qr_code_image": "qr_codes\\MSH-WRL-115540_QR.png",
+    "security_signature": "SHA256-A3476027CD5E"
+  },
+  {
+    "product_id": "WRD-BAM-131033",
+    "artisan_name": "Sunita Tai",
+    "language": "English",
+    "craft_type": "Wardha Bamboo Crafts",
+    "ai_confidence_pct": 98.7,
+    "original_boli": "Handcrafted eco-friendly bamboo basket from Wardha",
+    "english_title": "Authentic Wardha Bamboo Crafts by Sunita Tai",
+    "english_description": "Verified Wardha Bamboo Crafts from Wardha. Eco-friendly, sustainable bamboo craft handcrafted by tribal artisans of Wardha using seasoned local bamboo.",
+    "cultural_heritage_story": "Eco-friendly, sustainable bamboo craft handcrafted by tribal artisans of Wardha using seasoned local bamboo.",
+    "gi_reference": "Wardha & Seloo Tribal Bamboo Artisan Cluster",
+    "seo_tags": [
+      "Wardha Bamboo",
+      "Eco Friendly",
+      "Tribal Craft",
+      "Sustainable Decor"
+    ],
+    "pricing": {
+      "trader_payout": 110.0,
+      "recommended_direct_price": 280.0,
+      "online_retail_benchmark": 368.0,
+      "profit_uplift_pct": 154.5
+    },
+    "delivery_and_payment": "Doorstep Pickup | Prepaid UPI Only (No Online COD)",
+    "status": "PUBLISHED_LIVE",
+    "product_image_url": "/static/products/wardha_bamboo.jpg",
+    "assisted_by_gaon_sahayak": false,
+    "sahayak_name": "",
+    "village": "Seloo, Wardha",
+    "created_at": "2026-11-27 13:10:33",
+    "qr_code_image": "qr_codes\\WRD-BAM-131033_QR.png",
+    "security_signature": "SHA256-E408A70364F5",
+    "qr_image_url": "/qr_codes/WRD-BAM-131033_QR.png"
+  },
+  {
+    "product_id": "WRD-BAM-131223",
+    "artisan_name": "Sunita Tai",
+    "language": "English",
+    "craft_type": "Wardha Bamboo Crafts",
+    "ai_confidence_pct": 98.7,
+    "original_boli": "Handcrafted eco-friendly bamboo basket from Wardha",
+    "english_title": "Authentic Wardha Bamboo Crafts by Sunita Tai",
+    "english_description": "Verified Wardha Bamboo Crafts from Wardha. Eco-friendly, sustainable bamboo craft handcrafted by tribal artisans of Wardha using seasoned local bamboo.",
+    "cultural_heritage_story": "Eco-friendly, sustainable bamboo craft handcrafted by tribal artisans of Wardha using seasoned local bamboo.",
+    "gi_reference": "Wardha & Seloo Tribal Bamboo Artisan Cluster",
+    "seo_tags": [
+      "Wardha Bamboo",
+      "Eco Friendly",
+      "Tribal Craft",
+      "Sustainable Decor"
+    ],
+    "pricing": {
+      "trader_payout": 110.0,
+      "recommended_direct_price": 280.0,
+      "online_retail_benchmark": 368.0,
+      "profit_uplift_pct": 154.5
+    },
+    "delivery_and_payment": "Doorstep Pickup | Prepaid UPI Only (No Online COD)",
+    "status": "PUBLISHED_LIVE",
+    "product_image_url": "/static/products/wardha_bamboo.jpg",
+    "assisted_by_gaon_sahayak": false,
+    "sahayak_name": "",
+    "village": "Seloo, Wardha",
+    "created_at": "2026-11-27 13:12:23",
+    "qr_code_image": "qr_codes\\WRD-BAM-131223_QR.png",
+    "security_signature": "SHA256-2CE770B3027D",
+    "qr_image_url": "/qr_codes/WRD-BAM-131223_QR.png"
+  },
+  {
+    "product_id": "WRD-BAM-032042",
+    "artisan_name": "Sunita Tai",
+    "language": "English",
+    "craft_type": "Wardha Bamboo Crafts",
+    "ai_confidence_pct": 98.7,
+    "original_boli": "What is the name of the product",
+    "english_title": "Authentic Wardha Bamboo Crafts by Sunita Tai",
+    "english_description": "Verified Wardha Bamboo Crafts from Wardha. Eco-friendly, sustainable bamboo craft handcrafted by tribal artisans of Wardha using seasoned local bamboo.",
+    "cultural_heritage_story": "Eco-friendly, sustainable bamboo craft handcrafted by tribal artisans of Wardha using seasoned local bamboo.",
+    "gi_reference": "Wardha & Seloo Tribal Bamboo Artisan Cluster",
+    "seo_tags": [
+      "Wardha Bamboo",
+      "Eco Friendly",
+      "Tribal Craft",
+      "Sustainable Decor"
+    ],
+    "pricing": {
+      "trader_payout": 110.0,
+      "recommended_direct_price": 280.0,
+      "online_retail_benchmark": 368.0,
+      "profit_uplift_pct": 154.5
+    },
+    "delivery_and_payment": "Doorstep Pickup | Prepaid UPI Only (No Online COD)",
+    "status": "PUBLISHED_LIVE",
+    "product_image_url": "/media/webcam_20261127_031841.jpg",
+    "assisted_by_gaon_sahayak": false,
+    "sahayak_name": "",
+    "village": "Seloo, Wardha",
+    "created_at": "2026-11-27 03:20:42",
+    "qr_code_image": "qr_codes\\WRD-BAM-032042_QR.png",
+    "security_signature": "SHA256-69BCEB6CAEFD",
+    "qr_image_url": "/qr_codes/WRD-BAM-032042_QR.png"
+  }
+]
